@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/dachill19/dachill19/main/banner.svg" alt="Daffa Hasanal Arkaan, Fullstack Developer, Founder and Lead Engineer at Crescens Labs. TypeScript, React, Next.js, Python, PostgreSQL, Rust." width="846">
+<img src="https://raw.githubusercontent.com/dachill19/dachill19/main/banner.svg" alt="Daffa Hasanal Arkaan, Fullstack Developer, Founder and Lead Engineer at Crescens Labs. TypeScript, React, Next.js, Python, PostgreSQL, Rust." width="828">
 
 I build software for people who did not ask for software. They asked for their afternoon back.
 
