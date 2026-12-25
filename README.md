@@ -1,10 +1,7 @@
-<img src="https://raw.githubusercontent.com/dachill19/dachill19/main/banner.svg" alt="Daffa Hasanal Arkaan, Fullstack Developer, Founder and Lead Engineer at Crescens Labs. TypeScript, React, Next.js, Python, PostgreSQL, Rust." width="828">
+<a href="https://daffahasanal.vercel.app"><img src="https://raw.githubusercontent.com/dachill19/dachill19/main/banner.svg" alt="Daffa Hasanal Arkaan, Fullstack Developer, Founder and Lead Engineer at Crescens Labs." width="828"></a>
 
-I build web and desktop apps, from the interface down to the database.
-
-Informatics undergraduate at Universitas Sebelas Maret. Open to internships and freelance work.
-
-My portfolio works like a small operating system. You can drag the windows around, search with Ctrl K, or type commands in the terminal.
+<a href="https://daffahasanal.vercel.app"><img src="https://raw.githubusercontent.com/dachill19/dachill19/main/stack.svg" alt="Stack. languages: TypeScript, JavaScript, Python, Rust. frontend: React, Next.js, Tailwind, shadcn/ui, Motion, GSAP, Vite, Zustand, TanStack Query, Expo, Capacitor. backend: Node.js, Express, NestJS, FastAPI, Socket.io, Electron. data: PostgreSQL, SQLite, Redis, Prisma, Drizzle ORM, Supabase. ai: Groq API, LlamaIndex, Hugging Face, Pinecone. on-chain: Solana, Anchor, Pyth Network. infrastructure: Docker, Vercel, Railway, VPS, Cloudflare Workers, Turborepo, Playwright, Vitest." width="446"></a>
+<a href="https://daffahasanal.vercel.app"><img src="https://raw.githubusercontent.com/dachill19/dachill19/main/terminal.svg" alt="Terminal. Informatics undergraduate at Universitas Sebelas Maret, 2023–2027. Open to internships and freelance work. Honorable mention National Campus Hackathon · Superteam Indonesia · 2026. Top 7 Accelerate with Llama · Meta, with Hacktiv8 · 2025." width="378"></a>
 
 <a href="https://daffahasanal.vercel.app"><img src="https://raw.githubusercontent.com/dachill19/dachill19/main/btn-site.webp" alt="Portfolio: daffahasanal.vercel.app" width="230"></a>
 <a href="https://daffahasanal.vercel.app/cv"><img src="https://raw.githubusercontent.com/dachill19/dachill19/main/btn-cv.webp" alt="CV" width="92"></a>
